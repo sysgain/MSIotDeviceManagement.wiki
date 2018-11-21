@@ -79,7 +79,7 @@ The Rationale behind this IOT Solution for Whitegoods is to:
 Below Diagram explains the Core architecture for White Goods solution
 
 <p align="center">
-  <img src="https://github.com/ooha-m/MSIotDeviceManagement/raw/master/Images/corearchitecture.png">
+  <img src="https://github.com/sysgain/MSIotDeviceManagement/raw/master/Images/corearchitecture1.png">
 </p>
 
 Core Architecture components:
@@ -124,7 +124,7 @@ Basic solution will have all core components, in addition this solution also con
 The below diagram depicts the dataflow between azure components:
 
 <p align="center">
-  <img src="https://github.com/ooha-m/MSIotDeviceManagement/raw/master/Images/basic.png">
+  <img src="https://github.com/sysgain/MSIotDeviceManagement/raw/master/Images/d1.png">
 </p>
 
 Basic Architecture comprises of following components:
@@ -154,7 +154,7 @@ The main use of this solution is whenever disaster recovery occurs the redeploym
 The below diagram depicts the dataflow between azure components in standard solution:
 
 <p align="center">
-  <img src="https://github.com/ooha-m/MSIotDeviceManagement/raw/master/Images/A2.png">
+  <img src="https://github.com/sysgain/MSIotDeviceManagement/raw/master/Images/standardarchitecture.png">
 </p>
 
 Standard Architecture comprises of following components:
@@ -193,7 +193,7 @@ We have IoT Hub manual failover, Cosmos DB geo replication. Initially the Stream
 
 The below diagram depicts the dataflow between azure components in premium solution:
 
-![alt text](https://github.com/ooha-m/MSIotDeviceManagement/raw/master/Images/A3.png)
+![alt text](https://github.com/sysgain/MSIotDeviceManagement/raw/master/Images/premiumarchitecture.png)
 
 Premium Architecture comprises of following components:
 
@@ -214,7 +214,7 @@ This type of solution reduces downtime of solution when region is down. In this 
 ### 2.4 Conventional Data Work Flow 
 
 <p align="center">
-  <img src="https://github.com/ooha-m/MSIotDeviceManagement/raw/master/Images/D2.png">
+  <img src="https://github.com/sysgain/MSIotDeviceManagement/raw/master/Images/D2.png">
 </p>
 
 ### 2.5 Azure Components Functionality
@@ -394,7 +394,7 @@ Prices are calculated by Considering Location as East US and Pricing Model as **
 | **IoT HUB**        | Standard Tier: S1, Unlimited devices, 1 Unit-$25.00/per month 400,000 messages/da                      | $25.00    
 | **Log Analytics**      | First 5GB of data storage is free. Per GB(Standalone). After finishing 5GB, $2.30 per GB.                          | $2.30  
 | **Azure Automation Account**        | Capability: Process Automation 500 minutes of process automation and 744 hours of watchers are free each month     | $0.00   
-| **Notification Hub**       | Free                          | $0.00 
+| **Notification Hub**       | Free, Includes 1 million pushes for 500 active devices.                        | $0.00 
 | **Application Insight**       | Basic, 1GB * $2.30 Region: East US first 5GB free per month          | $2.30 
 | **Stream Analytics**   | Standard Streaming Unit, 1 unit(s) 1 * $80.30    | $80.30 
 |                     | **Estimated monthly cost**          | **190.51** 
@@ -403,7 +403,7 @@ Prices are calculated by Considering Location as East US and Pricing Model as **
 
 This Solution provides (Core + Monitoring +Hardening) features such as application Insights, OMS Log Analytics, High Availability, Security & Disaster recovery. The details on components used in this solution is listed in Section: 
 
-* The Estimated Monthly Azure cost is: **$364.90**
+* The Estimated Monthly Azure cost is: **$209.66pdatwd costing**
 
 'Note: Refer below table for the optional component list & Features.'
 
@@ -413,16 +413,16 @@ Prices are calculated by Location as East US and Pricing Model as **“PAYG”**
 
 | **Resource Name**           | **Size**           | **Azure Cost/month**                                                                                                                              
 | -------------              | -------------       | --------------------                                                                                                                                
-| **App Service Plan**       | Standard Tier; S1: 2 (Core(s), 1.75 GB RAM, 50 GB Storage) x 730 Hours; Windows OS    | $146.00  
+| **App Service Plan**       | Standard Tier; S1: Core(s), 1.75 GB RAM, 50 GB Storage x 730 Hours; Windows OS    | $73.00  
 | **Cosmos DB**   | Standard, throughput 400 RU/s (Request Units per second) 4x100 Rus(Throughput)- $23.36 10 GB storage – $2.50   | $25.86
 | **IoT HUB**        | Standard Tier: S1, Unlimited devices, 1 Unit-$25.00/per month 400,000 messages/day          | $25.00    
 | **Log Analytics**      | First 5GB of data storage is free. Per GB(Standalone) Region East US. After finishing 5GB, $2.30 per GB.     | $2.30   
-| **Azure Automation Account**        | 2*Capability: Process Automation 500 minutes of process automation and 744 hours of watchers are free each month.    | $0.00   
-| **Notification Hub**       | 2*Free                          | $0.00 
-| **Application Insight**       | 2 * Basic, 1GB * $2.30 Region: East US first 5GB free per month       | $4.60 
-| **Stream Analytics**   | 2 * Standard Streaming Unit, 1 unit(s) 1 * $80.30 Region: East US         | $160.60  
+| **Azure Automation Account**        | Capability: Process Automation     500 minutes of process automation and 744 hours of watchers are free each month.    | $0.00   
+| **Notification Hub**       | Free, Includes 1 million pushes for 500 active devices                          | $0.00 
+| **Application Insight**       | Basic, 1GB * $2.30 First 5GB free per month       | $2.30 
+| **Stream Analytics**   | Standard Streaming Unit, 1 unit(s) 1 * $80.30          | $80.30  
 | **Traffic Manager**     | DNS Query $0.54 + Azure Endpoint $0.36     | $0.90
-|                     | **Estimated monthly cost**          | **$364.90**
+|                     | **Estimated monthly cost**          | **$209.66**
 
 **Note: When we redeploy the solution, there will not be any extra cost, since primary region is already paid.** 
 
@@ -430,7 +430,7 @@ Prices are calculated by Location as East US and Pricing Model as **“PAYG”**
 
 This solution also provides (Core + Monitoring +Hardening), the difference between Standard & Premium solution is under Premium - Both the regions can be deployed at same time, and however this is not possible under standard solution. The details on components used in this solution is listed in Section: 
 
-* The Estimated Monthly Azure cost is: **$364.90**
+* The Estimated Monthly Azure cost is: **$365.26**
 
 **Pricing Model for Premium Solution:**
 
@@ -443,11 +443,11 @@ Prices are calculated by Considering Location as East US and Pricing Model as **
 | IoT-Hub                  	| S1, Unlimited devices, 1 Unit-$25.00/per month 400,000 messages/day                                               	| $25.00           	|
 | Log Analytics            	| First 5GB of data storage is free. Per GB(Standalone). After finishing 5GB, $2.30 per GB.                         	| $2.30            	|
 | Azure Automation Account 	| 2*Capability: Process Automation 500 minutes of process automation and 744 hours of watchers are free each month. 	| $0.00            	|
-| Notification Hub         	| 2 * Free                                                                                                          	| $0.00            	|
+| Notification Hub         	| 2 * Free, Includes 1 million pushes for 500 active devices.                                                        	| $0.00            	|
 | Application Insight      	| 2 * Basic, 1GB * $2.30 First 5GB free per month                                                                   	| $4.60            	|
 | Stream Analytics         	| 2 * Standard Streaming Unit, 1 unit(s) 1 * $80.30                                                                 	| $160.60          	|
 | Traffic Manager          	| DNS Query $0.54 + Azure Endpoint $0.36                                                                            	| $0.90            	|
-|                          	| **Estimated monthly cost**                                                                                            	| **$364.90**          	|
+|                          	| **Estimated monthly cost**                                                                                            	| **$365.26**          	|
 
 
 ### 3.2 Cost Comparison: 
@@ -487,21 +487,21 @@ The below Table explains the $ impact for the solutions by resources.
 
 | Resource Name            	| Basic  	| Standard 	| Premium 	|
 |--------------------------	|--------	|----------	|---------	|
-| App Service Plan         	| $54.75 	| $146.00  	| $146.00 	|
+| App Service Plan         	| $54.75 	| $73.00  	| $146.00 	|
 | Cosmos DB                	| $25.86 	| $25.86   	| $25.86  	|
-| Stream Analytics         	| $80.30 	| $160.60  	| $160.60 	|
+| Stream Analytics         	| $80.30 	| $80.30  	| $160.60 	|
 | IoT-Hub                  	| $25.00 	| $25.00   	| $25.00  	|
-| Application Insights     	| $2.30  	| $2.30    	| $2.30   	|
+| Application Insights     	| $2.30  	| $2.30    	| $4.60   	|
 | Log Analytics            	| $2.30  	| $2.30    	| $2.30   	|
 | Notification Hub         	| $0.00  	| $0.00    	| $0.00   	|
 | Azure Automation Account 	| $0.00  	| $0.00    	| $0.00   	|
-| Traffic Manager          	| $0.00  	| $0.54    	| $0.54   	|     
+| Traffic Manager          	| $0.00  	| $0.90    	| $0.90  	|     
 
 #### 3.2.3. Estimated Monthly Cost for each Solution:
 
 | Resource Name          	| Basic   	| Standard 	| Premium 	|
 |------------------------	|---------	|----------	|---------	|
-| Estimated monthly cost 	| $190.51 	| $364.90  	| $364.90 	|
+| Estimated monthly cost 	| $190.51 	| $209.66  	| $365.26 	|
 
 ## 4. What are paired regions? 
 
@@ -534,12 +534,12 @@ Each Azure region is paired with another region within the same geography, toget
 
 ## 5. Deployment Guide for the Solution
 
-To deploy the Basic, Standard or Premium Solution please refer **[Deployment Guide Documentation](https://github.com/ooha-m/MSIotDeviceManagement/blob/master/Documentation/DeploymentGuide.md)**.
+To deploy the Basic, Standard or Premium Solution please refer **[Deployment Guide Documentation](https://github.com/sysgain/MSIotDeviceManagement/blob/master/MSIotDeviceManagement-wiki/DeploymentGuide.md)**.
 
 ## 6. User Guide for the Solution
 
-For Running Blink Application and verifying the Device Management Web application, please refer **[User Guide Documentation](https://github.com/ooha-m/MSIotDeviceManagement/blob/master/Documentation/UserGuide.md)**.
+For Running Blink Application and verifying the Device Management Web application, please refer **[User Guide Documentation](https://github.com/sysgain/MSIotDeviceManagement/blob/master/MSIotDeviceManagement-wiki/UserGuide.md)**.
 
 ## 7. Administrator Guide for the Solution
 
-To configure and validate the Standard and Premium Solution, please refer the **[Administrator Guide Documentation](https://github.com/ooha-m/MSIotDeviceManagement/blob/master/Documentation/AdminGuide.md)**.
+To configure and validate the Standard and Premium Solution, please refer the **[Administrator Guide Documentation](https://github.com/sysgain/MSIotDeviceManagement/blob/master/MSIotDeviceManagement-wiki/AdminGuide.md)**.
